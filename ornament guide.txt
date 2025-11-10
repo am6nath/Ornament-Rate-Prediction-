@@ -1,0 +1,13 @@
+install venv :  
+
+python -m venv venv 
+
+venv\Scripts\activate
+
+then download the requirements by using this command : 
+
+pip install -r requirements.txt
+
+for run the program :  
+
+python manage.py runserver
